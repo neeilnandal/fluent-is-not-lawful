@@ -1,9 +1,15 @@
-# llm-chess-referee
+# Fluent is not lawful
 
-**Do language models follow the rules when they sound sure? A reconstruction of my MSc thesis on LLMs playing chess, and the experiments that come next.**
+**When a language model follows the rules, how much of that comes from the model, and how much from the scaffolding around it?**
+
+An independent follow-up study to my MSc thesis on large language models playing chess, testing the next experiments I committed to publicly in November 2026.
 
 Neeil Nandal · MSc Computer Science & Artificial Intelligence, Leiden University (LIACS), 2026
 Thesis: *Analysing the intelligence of AI LLMs in the game of Chess*, supervised by Dr Mike Preuss and Dr Matthias Müller-Brockhausen.
+
+## The question
+
+Models that sound sure still break rules. In my thesis, four open models made illegal chess moves, and prompt changes including chain-of-thought reduced them. But the test set-up also handed each model the board and the full list of legal moves, and a referee replaced any illegal move. This study separates those supports: it removes them one at a time, then tests chain-of-thought and a referee that explains its rejections, so each one's contribution can be measured on its own. Chess is the test bed because every move is either legal or not; the question matters wherever an AI agent must follow written rules.
 
 ---
 
@@ -41,9 +47,9 @@ python -m unittest discover -s tests   # 5 tests
 
 Requires Python 3.10 or later; the re-analysis uses the standard library only.
 
-## What comes next
+## The experiments
 
-The recovered harness already gave each model the board position and the full list of legal moves. The next experiments therefore remove those supports one at a time, to measure how much of the models' rule-following came from the scaffolding rather than the model, and test chain-of-thought and a referee that explains its rejection. The design is in section 9 of the dossier.
+Every condition plays Stockfish at a low level and changes one thing against the thesis-like set-up: no legal-move list; history only, no board; chain-of-thought; and a referee that returns its reason for one retry. Each model reply is stored and classed as unreadable, readable but illegal, or legal. The full design is in section 9 of the dossier; results will appear here as each condition completes.
 
 ## Repository layout
 

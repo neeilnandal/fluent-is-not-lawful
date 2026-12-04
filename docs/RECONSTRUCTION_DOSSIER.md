@@ -222,7 +222,7 @@ This supersedes the condition list in the 2 Dec repo plan (A–D), which assumed
 
 ---
 
-## 10. Open questions for Neeil
+## 10. Open provenance questions
 
 | # | Question | Why it matters |
 |---|---|---|
