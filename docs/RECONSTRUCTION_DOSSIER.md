@@ -218,6 +218,8 @@ The 3 Nov synthesis proposed three experiments: (1) fix the protocol (retry with
 
 This supersedes the condition list in the 2 Dec repo plan (A–D), which assumed the thesis baseline used move history only.
 
+**Opponent and cap:** every condition, H0 included, plays against Stockfish at a low level, so the conditions differ in one thing only. H0 is also run once in self-play with a 200 half-move cap (working assumption WA-3), as a check that the rebuilt harness behaves like the logged thesis runs.
+
 ---
 
 ## 10. Open questions for Neeil
@@ -234,3 +236,26 @@ This supersedes the condition list in the 2 Dec repo plan (A–D), which assumed
 | Q8 | Do you have Arena PGNs for the Stockfish and LLM-vs-LLM games? | D-13 |
 | Q9 | What were the GPT-4o-mini runs for? | D-16 |
 | Q10 | The LIACS public link, to confirm it matches the audited PDF | Provenance |
+
+**Status (4 Dec 2026):** no further files exist, and Q1, Q3 and Q4 cannot be answered from memory. The questions stay open; the work proceeds on the working assumptions in section 11.
+
+---
+
+## 11. Working assumptions (adopted 4 Dec 2026)
+
+Each assumption is the reading best supported by the surviving evidence. Each one is stated in the README wherever it affects a result, and is revised if new evidence appears.
+
+| ID | Open question | Working assumption | Basis | How the new work handles it |
+|---|---|---|---|---|
+| WA-1 | Q1: which Llama tag produced Blocks 1–5 | **Exact tag unrecorded; most likely the community upload** `GandalfBaum/llama3.2-claude3.7` | The only surviving code (13 Apr) pulls it, six days before the first logged block (19 Apr); no evidence of a switch | Historical results are labelled "Llama 3.2 (Ollama; exact tag unrecorded)". New runs use the official `llama3.2:3b` tag with its digest logged. Optional check: run H0 once with each tag and report whether the difference matters |
+| WA-2 | Q4: how Figure 12 was counted | **Method unrecorded.** The figures are cited only as "reported in the thesis" and are never re-derived or extended | No counting code, no logs; the recovered code prints fallbacks without storing them | The new harness defines the metric precisely: per reply, *unreadable*, *readable but illegal*, or *legal*, all stored |
+| WA-3 | Q3: what the automated runner did | **Self-play, same harness as the notebook, games stopped at 200 half-moves, result taken from python-chess** (`*` when stopped) | Thesis: "max moves 200"; Figure 13 averages cap at exactly 100 full moves (= 200 half-moves); the log uses python-chess's `*` | H0 rebuilds this runner as specified and is labelled a reconstruction, not the original |
+| WA-4 | Q2: tags of the other models | Ollama's default tags at the time; sizes unrecorded | No other evidence | Historical results carry no size claims; new runs record exact tags |
+| WA-5 | Q5: CoT prompt | Lost | No copy exists | A3 uses a new, published CoT prompt, labelled new |
+| WA-6 | Q6: Mistral 0.8 rerun | Reason unknown | — | Both blocks are reported side by side |
+| WA-7 | Q7: Block 4 label (0.5) vs Figure 10 (0.8) | **The log label is taken as correct**, so Figure 10's "Llama 3.2 @ 0.8" bar most likely shows the 0.5 run | The log was written at run time; the figure was assembled later | Noted as a probable figure mislabel |
+| WA-8 | Q8: Stockfish and LLM-vs-LLM records | None exist | — | Figures 14–15 cited as thesis-reported only |
+| WA-9 | Q9: GPT-4o-mini runs | Exploratory, outside the thesis scope | Not mentioned in the thesis | Reported as exploratory in the re-analysis |
+| WA-10 | Q10: LIACS public copy | Same as the audited PDF of 19 May 2026 | Same title, author, supervisors and date | Link added to the README once confirmed |
+
+**Consequence for the public claims:** none of the assumptions changes the wording rules in sections 6 and 7. They only decide how the new runs are labelled.

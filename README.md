@@ -19,11 +19,11 @@ This repository has three layers, kept strictly apart:
 
 Thesis results always come from the original runs and are cited to the thesis. Results produced by code in this repository are reported separately and are never presented as thesis results.
 
-The full audit of the thesis, including every discrepancy found and how it is handled, is in **[docs/RECONSTRUCTION_DOSSIER.md](docs/RECONSTRUCTION_DOSSIER.md)**.
+The full audit of the thesis, including every discrepancy found and how it is handled, is in **[docs/RECONSTRUCTION_DOSSIER.md](docs/RECONSTRUCTION_DOSSIER.md)**. Where the surviving records are silent, the work rests on stated working assumptions (dossier section 11), not on guesses presented as fact.
 
 ## What the thesis found
 
-Four open models (Llama 3.2, DeepSeek-R1, Qwen 2.5 and Mistral 7B, run locally through Ollama) played chess through a Python wrapper. A python-chess referee supplied the legal moves and replaced any illegal reply with a random legal move, so no illegal move reached the board.
+Four open models (Llama 3.2, DeepSeek-R1, Qwen 2.5 and Mistral 7B, run locally through Ollama; exact model tags were not recorded) played chess through a Python wrapper. A python-chess referee supplied the legal moves and replaced any illegal reply with a random legal move, so no illegal move reached the board.
 
 - **Illegal moves were common.** The thesis reports 11–16% illegal moves per model, falling to 2–4% after prompt changes including chain-of-thought (thesis Figure 12). The raw counts behind these figures did not survive.
 - **Decisive results were rare.** Most games were drawn or stopped unfinished; Qwen 2.5 drew every game.
