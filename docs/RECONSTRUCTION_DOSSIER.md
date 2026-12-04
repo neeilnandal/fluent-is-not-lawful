@@ -181,7 +181,7 @@ Severity: **High** = affects a headline claim; **Medium** = affects a figure or 
 | Many rounds of temperature changes did not move the illegal-move rate | Author account (D); thesis varies temperature | Plausible, not in raw data | Keep as personal account |
 | About 80% of LLM-vs-LLM games were draws (LinkedIn) | E1 Fig 15: 53 of 60 | Understated, and includes move-limit draws | "53 of 60 LLM-vs-LLM games were drawn or hit the move limit" |
 | Stockfish beat every model (LinkedIn) | E1 Fig 14 | Supported as reported; no records | Keep, cited to thesis |
-| Llama 3.2 by Meta | D-01 | Uncertain | "Llama 3.2 (3B, via Ollama)" until Q1 is answered |
+| Llama 3.2 by Meta | D-01 | Uncertain | "Llama 3.2 (via Ollama)", with no maker or size claim (WA-1) |
 | Draw rates 80–100% at both temperatures | E5 reproduces only with unfinished counted as draws | Needs qualification | "Most games were drawn or stopped unfinished" |
 
 No claim was found to be contradicted by the evidence. Several are less precise than they read.
