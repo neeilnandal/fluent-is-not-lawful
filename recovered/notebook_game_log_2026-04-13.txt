@@ -1,0 +1,3131 @@
+2026-04-13 17:29:16.092049
+[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l
+r n b q k b n r
+p p p p p p p p
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+P P P P P P P P
+R N B Q K B N R
+White move: g1f3
+r n b q k b n r
+p p p p p p p p
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . N . .
+P P P P P P P P
+R N B Q K B . R
+Picking a random legal move.
+Black move: a7a6
+r n b q k b n r
+. p p p p p p p
+p . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . N . .
+P P P P P P P P
+R N B Q K B . R
+White move: f3g5
+r n b q k b n r
+. p p p p p p p
+p . . . . . . .
+. . . . . . N .
+. . . . . . . .
+. . . . . . . .
+P P P P P P P P
+R N B Q K B . R
+Black move: g8f6
+r n b q k b . r
+. p p p p p p p
+p . . . . n . .
+. . . . . . N .
+. . . . . . . .
+. . . . . . . .
+P P P P P P P P
+R N B Q K B . R
+White move: g5f7
+r n b q k b . r
+. p p p p N p p
+p . . . . n . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+P P P P P P P P
+R N B Q K B . R
+Black move: e8f7
+r n b q . b . r
+. p p p p k p p
+p . . . . n . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+P P P P P P P P
+R N B Q K B . R
+White move: e2e4
+r n b q . b . r
+. p p p p k p p
+p . . . . n . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . .
+P P P P . P P P
+R N B Q K B . R
+Black move: f7g8
+r n b q . b k r
+. p p p p . p p
+p . . . . n . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . .
+P P P P . P P P
+R N B Q K B . R
+White move: f1e2
+r n b q . b k r
+. p p p p . p p
+p . . . . n . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . .
+P P P P B P P P
+R N B Q K . . R
+Black move: f6g4
+r n b q . b k r
+. p p p p . p p
+p . . . . . . .
+. . . . . . . .
+. . . . P . n .
+. . . . . . . .
+P P P P B P P P
+R N B Q K . . R
+White move: e2c4
+r n b q . b k r
+. p p p p . p p
+p . . . . . . .
+. . . . . . . .
+. . B . P . n .
+. . . . . . . .
+P P P P . P P P
+R N B Q K . . R
+Black move: e7e6
+r n b q . b k r
+. p p p . . p p
+p . . . p . . .
+. . . . . . . .
+. . B . P . n .
+. . . . . . . .
+P P P P . P P P
+R N B Q K . . R
+White move: c4e6
+r n b q . b k r
+. p p p . . p p
+p . . . B . . .
+. . . . . . . .
+. . . . P . n .
+. . . . . . . .
+P P P P . P P P
+R N B Q K . . R
+Black move: d7e6
+r n b q . b k r
+. p p . . . p p
+p . . . p . . .
+. . . . . . . .
+. . . . P . n .
+. . . . . . . .
+P P P P . P P P
+R N B Q K . . R
+White move: d1g4
+r n b q . b k r
+. p p . . . p p
+p . . . p . . .
+. . . . . . . .
+. . . . P . Q .
+. . . . . . . .
+P P P P . P P P
+R N B . K . . R
+Black move: d8f6
+r n b . . b k r
+. p p . . . p p
+p . . . p q . .
+. . . . . . . .
+. . . . P . Q .
+. . . . . . . .
+P P P P . P P P
+R N B . K . . R
+White move: g4f5
+r n b . . b k r
+. p p . . . p p
+p . . . p q . .
+. . . . . Q . .
+. . . . P . . .
+. . . . . . . .
+P P P P . P P P
+R N B . K . . R
+Black move: f8d6
+r n b . . . k r
+. p p . . . p p
+p . . b p q . .
+. . . . . Q . .
+. . . . P . . .
+. . . . . . . .
+P P P P . P P P
+R N B . K . . R
+White move: f5h5
+r n b . . . k r
+. p p . . . p p
+p . . b p q . .
+. . . . . . . Q
+. . . . P . . .
+. . . . . . . .
+P P P P . P P P
+R N B . K . . R
+Black move: f6f8
+r n b . . q k r
+. p p . . . p p
+p . . b p . . .
+. . . . . . . Q
+. . . . P . . .
+. . . . . . . .
+P P P P . P P P
+R N B . K . . R
+Picking a random legal move.
+White move: h2h3
+r n b . . q k r
+. p p . . . p p
+p . . b p . . .
+. . . . . . . Q
+. . . . P . . .
+. . . . . . . P
+P P P P . P P .
+R N B . K . . R
+Black move: f8e8
+r n b . q . k r
+. p p . . . p p
+p . . b p . . .
+. . . . . . . Q
+. . . . P . . .
+. . . . . . . P
+P P P P . P P .
+R N B . K . . R
+Picking a random legal move.
+White move: h5h6
+r n b . q . k r
+. p p . . . p p
+p . . b p . . Q
+. . . . . . . .
+. . . . P . . .
+. . . . . . . P
+P P P P . P P .
+R N B . K . . R
+Black move: e8d7
+r n b . . . k r
+. p p q . . p p
+p . . b p . . Q
+. . . . . . . .
+. . . . P . . .
+. . . . . . . P
+P P P P . P P .
+R N B . K . . R
+White move: h6g7
+r n b . . . k r
+. p p q . . Q p
+p . . b p . . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . P
+P P P P . P P .
+R N B . K . . R
+Black move: d7g7
+r n b . . . k r
+. p p . . . q p
+p . . b p . . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . P
+P P P P . P P .
+R N B . K . . R
+White move: e1e2
+r n b . . . k r
+. p p . . . q p
+p . . b p . . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . P
+P P P P K P P .
+R N B . . . . R
+Black move: d6f8
+r n b . . b k r
+. p p . . . q p
+p . . . p . . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . P
+P P P P K P P .
+R N B . . . . R
+White move: e2f1
+r n b . . b k r
+. p p . . . q p
+p . . . p . . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . P
+P P P P . P P .
+R N B . . K . R
+Black move: g7f7
+r n b . . b k r
+. p p . . q . p
+p . . . p . . .
+. . . . . . . .
+. . . . P . . .
+. . . . . . . P
+P P P P . P P .
+R N B . . K . R
+White move: g2g4
+r n b . . b k r
+. p p . . q . p
+p . . . p . . .
+. . . . . . . .
+. . . . P . P .
+. . . . . . . P
+P P P P . P . .
+R N B . . K . R
+Black move: f7g6
+r n b . . b k r
+. p p . . . . p
+p . . . p . q .
+. . . . . . . .
+. . . . P . P .
+. . . . . . . P
+P P P P . P . .
+R N B . . K . R
+Picking a random legal move.
+White move: a2a3
+r n b . . b k r
+. p p . . . . p
+p . . . p . q .
+. . . . . . . .
+. . . . P . P .
+P . . . . . . P
+. P P P . P . .
+R N B . . K . R
+Black move: f8e7
+r n b . . . k r
+. p p . b . . p
+p . . . p . q .
+. . . . . . . .
+. . . . P . P .
+P . . . . . . P
+. P P P . P . .
+R N B . . K . R
+White move: f1e2
+r n b . . . k r
+. p p . b . . p
+p . . . p . q .
+. . . . . . . .
+. . . . P . P .
+P . . . . . . P
+. P P P K P . .
+R N B . . . . R
+Black move: e7d8
+r n b b . . k r
+. p p . . . . p
+p . . . p . q .
+. . . . . . . .
+. . . . P . P .
+P . . . . . . P
+. P P P K P . .
+R N B . . . . R
+White move: g4g5
+r n b b . . k r
+. p p . . . . p
+p . . . p . q .
+. . . . . . P .
+. . . . P . . .
+P . . . . . . P
+. P P P K P . .
+R N B . . . . R
+Black move: d8f6
+r n b . . . k r
+. p p . . . . p
+p . . . p b q .
+. . . . . . P .
+. . . . P . . .
+P . . . . . . P
+. P P P K P . .
+R N B . . . . R
+White move: e2f3
+r n b . . . k r
+. p p . . . . p
+p . . . p b q .
+. . . . . . P .
+. . . . P . . .
+P . . . . K . P
+. P P P . P . .
+R N B . . . . R
+Picking a random legal move.
+Black move: c7c6
+r n b . . . k r
+. p . . . . . p
+p . p . p b q .
+. . . . . . P .
+. . . . P . . .
+P . . . . K . P
+. P P P . P . .
+R N B . . . . R
+White move: f3g4
+r n b . . . k r
+. p . . . . . p
+p . p . p b q .
+. . . . . . P .
+. . . . P . K .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+Black move: c8d7
+r n . . . . k r
+. p . b . . . p
+p . p . p b q .
+. . . . . . P .
+. . . . P . K .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+White move: g4h4
+r n . . . . k r
+. p . b . . . p
+p . p . p b q .
+. . . . . . P .
+. . . . P . . K
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+Black move: g8f8
+r n . . . k . r
+. p . b . . . p
+p . p . p b q .
+. . . . . . P .
+. . . . P . . K
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+White move: h4g4
+r n . . . k . r
+. p . b . . . p
+p . p . p b q .
+. . . . . . P .
+. . . . P . K .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+Black move: f8g7
+r n . . . . . r
+. p . b . . k p
+p . p . p b q .
+. . . . . . P .
+. . . . P . K .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+White move: g4f4
+r n . . . . . r
+. p . b . . k p
+p . p . p b q .
+. . . . . . P .
+. . . . P K . .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+Picking a random legal move.
+Black move: f6g5
+r n . . . . . r
+. p . b . . k p
+p . p . p . q .
+. . . . . . b .
+. . . . P K . .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+White move: f4e5
+r n . . . . . r
+. p . b . . k p
+p . p . p . q .
+. . . . K . b .
+. . . . P . . .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+Black move: g7h6
+r n . . . . . r
+. p . b . . . p
+p . p . p . q k
+. . . . K . b .
+. . . . P . . .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+White move: e5d4
+r n . . . . . r
+. p . b . . . p
+p . p . p . q k
+. . . . . . b .
+. . . K P . . .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+Black move: g6f5
+r n . . . . . r
+. p . b . . . p
+p . p . p . . k
+. . . . . q b .
+. . . K P . . .
+P . . . . . . P
+. P P P . P . .
+R N B . . . . R
+Picking a random legal move.
+White move: h3h4
+r n . . . . . r
+. p . b . . . p
+p . p . p . . k
+. . . . . q b .
+. . . K P . . P
+P . . . . . . .
+. P P P . P . .
+R N B . . . . R
+Black move: f5e5
+r n . . . . . r
+. p . b . . . p
+p . p . p . . k
+. . . . q . b .
+. . . K P . . P
+P . . . . . . .
+. P P P . P . .
+R N B . . . . R
+Picking a random legal move.
+White move: d4d3
+r n . . . . . r
+. p . b . . . p
+p . p . p . . k
+. . . . q . b .
+. . . . P . . P
+P . . K . . . .
+. P P P . P . .
+R N B . . . . R
+Picking a random legal move.
+Black move: e5e4
+r n . . . . . r
+. p . b . . . p
+p . p . p . . k
+. . . . . . b .
+. . . . q . . P
+P . . K . . . .
+. P P P . P . .
+R N B . . . . R
+White move: d3e4
+r n . . . . . r
+. p . b . . . p
+p . p . p . . k
+. . . . . . b .
+. . . . K . . P
+P . . . . . . .
+. P P P . P . .
+R N B . . . . R
+Black move: g5f6
+r n . . . . . r
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . K . . P
+P . . . . . . .
+. P P P . P . .
+R N B . . . . R
+Picking a random legal move.
+White move: e4d3
+r n . . . . . r
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . . . . P
+P . . K . . . .
+. P P P . P . .
+R N B . . . . R
+Black move: d7e8
+r n . . b . . r
+. p . . . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . . . . P
+P . . K . . . .
+. P P P . P . .
+R N B . . . . R
+White move: d3e4
+r n . . b . . r
+. p . . . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . K . . P
+P . . . . . . .
+. P P P . P . .
+R N B . . . . R
+Black move: e8d7
+r n . . . . . r
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . K . . P
+P . . . . . . .
+. P P P . P . .
+R N B . . . . R
+Picking a random legal move.
+White move: c2c3
+r n . . . . . r
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . K . . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . . R
+Picking a random legal move.
+Black move: h8e8
+r n . . r . . .
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . K . . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . . R
+White move: e4f4
+r n . . r . . .
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . . K . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . . R
+Picking a random legal move.
+Black move: f6g7
+r n . . r . . .
+. p . b . . b p
+p . p . p . . k
+. . . . . . . .
+. . . . . K . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . . R
+Picking a random legal move.
+White move: h1g1
+r n . . r . . .
+. p . b . . b p
+p . p . p . . k
+. . . . . . . .
+. . . . . K . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . R .
+Black move: g7f6
+r n . . r . . .
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . . K . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . R .
+White move: f4g4
+r n . . r . . .
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . . . K P
+P . P . . . . .
+. P . P . P . .
+R N B . . . R .
+Black move: e8f8
+r n . . . r . .
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . . . K P
+P . P . . . . .
+. P . P . P . .
+R N B . . . R .
+White move: g4f4
+r n . . . r . .
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . . K . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . R .
+Black move: f8h8
+r n . . . . . r
+. p . b . . . p
+p . p . p b . k
+. . . . . . . .
+. . . . . K . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . R .
+Picking a random legal move.
+White move: g1g7
+r n . . . . . r
+. p . b . . R p
+p . p . p b . k
+. . . . . . . .
+. . . . . K . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . . .
+Picking a random legal move.
+Black move: h6g7
+r n . . . . . r
+. p . b . . k p
+p . p . p b . .
+. . . . . . . .
+. . . . . K . P
+P . P . . . . .
+. P . P . P . .
+R N B . . . . .
+White move: f4g4
+r n . . . . . r
+. p . b . . k p
+p . p . p b . .
+. . . . . . . .
+. . . . . . K P
+P . P . . . . .
+. P . P . P . .
+R N B . . . . .
+Black move: h7h6
+r n . . . . . r
+. p . b . . k .
+p . p . p b . p
+. . . . . . . .
+. . . . . . K P
+P . P . . . . .
+. P . P . P . .
+R N B . . . . .
+White move: f2f4
+r n . . . . . r
+. p . b . . k .
+p . p . p b . p
+. . . . . . . .
+. . . . . P K P
+P . P . . . . .
+. P . P . . . .
+R N B . . . . .
+Black move: g7h7
+r n . . . . . r
+. p . b . . . k
+p . p . p b . p
+. . . . . . . .
+. . . . . P K P
+P . P . . . . .
+. P . P . . . .
+R N B . . . . .
+Picking a random legal move.
+White move: h4h5
+r n . . . . . r
+. p . b . . . k
+p . p . p b . p
+. . . . . . . P
+. . . . . P K .
+P . P . . . . .
+. P . P . . . .
+R N B . . . . .
+Black move: f6h4
+r n . . . . . r
+. p . b . . . k
+p . p . p . . p
+. . . . . . . P
+. . . . . P K b
+P . P . . . . .
+. P . P . . . .
+R N B . . . . .
+Picking a random legal move.
+White move: b2b3
+r n . . . . . r
+. p . b . . . k
+p . p . p . . p
+. . . . . . . P
+. . . . . P K b
+P P P . . . . .
+. . . P . . . .
+R N B . . . . .
+Black move: h8e8
+r n . . r . . .
+. p . b . . . k
+p . p . p . . p
+. . . . . . . P
+. . . . . P K b
+P P P . . . . .
+. . . P . . . .
+R N B . . . . .
+White move: g4h4
+r n . . r . . .
+. p . b . . . k
+p . p . p . . p
+. . . . . . . P
+. . . . . P . K
+P P P . . . . .
+. . . P . . . .
+R N B . . . . .
+Black move: e8d8
+r n . r . . . .
+. p . b . . . k
+p . p . p . . p
+. . . . . . . P
+. . . . . P . K
+P P P . . . . .
+. . . P . . . .
+R N B . . . . .
+White move: c3c4
+r n . r . . . .
+. p . b . . . k
+p . p . p . . p
+. . . . . . . P
+. . P . . P . K
+P P . . . . . .
+. . . P . . . .
+R N B . . . . .
+Picking a random legal move.
+Black move: h7g8
+r n . r . . k .
+. p . b . . . .
+p . p . p . . p
+. . . . . . . P
+. . P . . P . K
+P P . . . . . .
+. . . P . . . .
+R N B . . . . .
+White move: c1b2
+r n . r . . k .
+. p . b . . . .
+p . p . p . . p
+. . . . . . . P
+. . P . . P . K
+P P . . . . . .
+. B . P . . . .
+R N . . . . . .
+Black move: g8f7
+r n . r . . . .
+. p . b . k . .
+p . p . p . . p
+. . . . . . . P
+. . P . . P . K
+P P . . . . . .
+. B . P . . . .
+R N . . . . . .
+White move: h4g4
+r n . r . . . .
+. p . b . k . .
+p . p . p . . p
+. . . . . . . P
+. . P . . P K .
+P P . . . . . .
+. B . P . . . .
+R N . . . . . .
+Black move: d8e8
+r n . . r . . .
+. p . b . k . .
+p . p . p . . p
+. . . . . . . P
+. . P . . P K .
+P P . . . . . .
+. B . P . . . .
+R N . . . . . .
+Picking a random legal move.
+White move: b2f6
+r n . . r . . .
+. p . b . k . .
+p . p . p B . p
+. . . . . . . P
+. . P . . P K .
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Black move: e8d8
+r n . r . . . .
+. p . b . k . .
+p . p . p B . p
+. . . . . . . P
+. . P . . P K .
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: f6h4
+r n . r . . . .
+. p . b . k . .
+p . p . p . . p
+. . . . . . . P
+. . P . . P K B
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Black move: d8h8
+r n . . . . . r
+. p . b . k . .
+p . p . p . . p
+. . . . . . . P
+. . P . . P K B
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: h4g5
+r n . . . . . r
+. p . b . k . .
+p . p . p . . p
+. . . . . . B P
+. . P . . P K .
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Black move: h8f8
+r n . . . r . .
+. p . b . k . .
+p . p . p . . p
+. . . . . . B P
+. . P . . P K .
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: g5f6
+r n . . . r . .
+. p . b . k . .
+p . p . p B . p
+. . . . . . . P
+. . P . . P K .
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Picking a random legal move.
+Black move: b7b6
+r n . . . r . .
+. . . b . k . .
+p p p . p B . p
+. . . . . . . P
+. . P . . P K .
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: g4h4
+r n . . . r . .
+. . . b . k . .
+p p p . p B . p
+. . . . . . . P
+. . P . . P . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Picking a random legal move.
+Black move: e6e5
+r n . . . r . .
+. . . b . k . .
+p p p . . B . p
+. . . . p . . P
+. . P . . P . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: h4g3
+r n . . . r . .
+. . . b . k . .
+p p p . . B . p
+. . . . p . . P
+. . P . . P . .
+P P . . . . K .
+. . . P . . . .
+R N . . . . . .
+Black move: d7e6
+r n . . . r . .
+. . . . . k . .
+p p p . b B . p
+. . . . p . . P
+. . P . . P . .
+P P . . . . K .
+. . . P . . . .
+R N . . . . . .
+White move: f6h8
+r n . . . r . B
+. . . . . k . .
+p p p . b . . p
+. . . . p . . P
+. . P . . P . .
+P P . . . . K .
+. . . P . . . .
+R N . . . . . .
+Picking a random legal move.
+Black move: e5f4
+r n . . . r . B
+. . . . . k . .
+p p p . b . . p
+. . . . . . . P
+. . P . . p . .
+P P . . . . K .
+. . . P . . . .
+R N . . . . . .
+White move: g3h4
+r n . . . r . B
+. . . . . k . .
+p p p . b . . p
+. . . . . . . P
+. . P . . p . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Black move: e6c8
+r n b . . r . B
+. . . . . k . .
+p p p . . . . p
+. . . . . . . P
+. . P . . p . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Picking a random legal move.
+White move: c4c5
+r n b . . r . B
+. . . . . k . .
+p p p . . . . p
+. . P . . . . P
+. . . . . p . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Picking a random legal move.
+Black move: c8b7
+r n . . . r . B
+. b . . . k . .
+p p p . . . . p
+. . P . . . . P
+. . . . . p . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: h8e5
+r n . . . r . .
+. b . . . k . .
+p p p . . . . p
+. . P . B . . P
+. . . . . p . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Black move: f8h8
+r n . . . . . r
+. b . . . k . .
+p p p . . . . p
+. . P . B . . P
+. . . . . p . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: e5f4
+r n . . . . . r
+. b . . . k . .
+p p p . . . . p
+. . P . . . . P
+. . . . . B . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Black move: f7g8
+r n . . . . k r
+. b . . . . . .
+p p p . . . . p
+. . P . . . . P
+. . . . . B . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: f4g5
+r n . . . . k r
+. b . . . . . .
+p p p . . . . p
+. . P . . . B P
+. . . . . . . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Black move: b7c8
+r n b . . . k r
+. . . . . . . .
+p p p . . . . p
+. . P . . . B P
+. . . . . . . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+White move: g5h6
+r n b . . . k r
+. . . . . . . .
+p p p . . . . B
+. . P . . . . P
+. . . . . . . K
+P P . . . . . .
+. . . P . . . .
+R N . . . . . .
+Black move: c8h3
+r n . . . . k r
+. . . . . . . .
+p p p . . . . B
+. . P . . . . P
+. . . . . . . K
+P P . . . . . b
+. . . P . . . .
+R N . . . . . .
+Picking a random legal move.
+White move: b1c3
+r n . . . . k r
+. . . . . . . .
+p p p . . . . B
+. . P . . . . P
+. . . . . . . K
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+Black move: g8h7
+r n . . . . . r
+. . . . . . . k
+p p p . . . . B
+. . P . . . . P
+. . . . . . . K
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+White move: h4g5
+r n . . . . . r
+. . . . . . . k
+p p p . . . . B
+. . P . . . K P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+Black move: h8d8
+r n . r . . . .
+. . . . . . . k
+p p p . . . . B
+. . P . . . K P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+White move: g5f6
+r n . r . . . .
+. . . . . . . k
+p p p . . K . B
+. . P . . . . P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+Black move: d8e8
+r n . . r . . .
+. . . . . . . k
+p p p . . K . B
+. . P . . . . P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+White move: h6f8
+r n . . r B . .
+. . . . . . . k
+p p p . . K . .
+. . P . . . . P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+Black move: e8e5
+r n . . . B . .
+. . . . . . . k
+p p p . . K . .
+. . P . r . . P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+White move: f8e7
+r n . . . . . .
+. . . . B . . k
+p p p . . K . .
+. . P . r . . P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+Black move: h7g8
+r n . . . . k .
+. . . . B . . .
+p p p . . K . .
+. . P . r . . P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+White move: e7d8
+r n . B . . k .
+. . . . . . . .
+p p p . . K . .
+. . P . r . . P
+. . . . . . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+Black move: e5e4
+r n . B . . k .
+. . . . . . . .
+p p p . . K . .
+. . P . . . . P
+. . . . r . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+White move: d8c7
+r n . . . . k .
+. . B . . . . .
+p p p . . K . .
+. . P . . . . P
+. . . . r . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+Black move: g8h7
+r n . . . . . .
+. . B . . . . k
+p p p . . K . .
+. . P . . . . P
+. . . . r . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+White move: c7d6
+r n . . . . . .
+. . . . . . . k
+p p p B . K . .
+. . P . . . . P
+. . . . r . . .
+P P N . . . . b
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+Black move: h3g4
+r n . . . . . .
+. . . . . . . k
+p p p B . K . .
+. . P . . . . P
+. . . . r . b .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: d6e5
+r n . . . . . .
+. . . . . . . k
+p p p . . K . .
+. . P . B . . P
+. . . . r . b .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: g4h5
+r n . . . . . .
+. . . . . . . k
+p p p . . K . .
+. . P . B . . b
+. . . . r . . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+White move: f6e7
+r n . . . . . .
+. . . . K . . k
+p p p . . . . .
+. . P . B . . b
+. . . . r . . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: h7g6
+r n . . . . . .
+. . . . K . . .
+p p p . . . k .
+. . P . B . . b
+. . . . r . . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: e7d8
+r n . K . . . .
+. . . . . . . .
+p p p . . . k .
+. . P . B . . b
+. . . . r . . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+Black move: a8a7
+. n . K . . . .
+r . . . . . . .
+p p p . . . k .
+. . P . B . . b
+. . . . r . . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: e5f4
+. n . K . . . .
+r . . . . . . .
+p p p . . . k .
+. . P . . . . b
+. . . . r B . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: e4e8
+. n . K r . . .
+r . . . . . . .
+p p p . . . k .
+. . P . . . . b
+. . . . . B . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+White move: d8e8
+. n . . K . . .
+r . . . . . . .
+p p p . . . k .
+. . P . . . . b
+. . . . . B . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: a7h7
+. n . . K . . .
+. . . . . . . r
+p p p . . . k .
+. . P . . . . b
+. . . . . B . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: f4h6
+. n . . K . . .
+. . . . . . . r
+p p p . . . k B
+. . P . . . . b
+. . . . . . . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: h5g4
+. n . . K . . .
+. . . . . . . r
+p p p . . . k B
+. . P . . . . .
+. . . . . . b .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: e8d8
+. n . K . . . .
+. . . . . . . r
+p p p . . . k B
+. . P . . . . .
+. . . . . . b .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: g4f5
+. n . K . . . .
+. . . . . . . r
+p p p . . . k B
+. . P . . b . .
+. . . . . . . .
+P P N . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: c3d5
+. n . K . . . .
+. . . . . . . r
+p p p . . . k B
+. . P N . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: f5g4
+. n . K . . . .
+. . . . . . . r
+p p p . . . k B
+. . P N . . . .
+. . . . . . b .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+White move: d5f4
+. n . K . . . .
+. . . . . . . r
+p p p . . . k B
+. . P . . . . .
+. . . . . N b .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: g6f7
+. n . K . . . .
+. . . . . k . r
+p p p . . . . B
+. . P . . . . .
+. . . . . N b .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: d8c7
+. n . . . . . .
+. . K . . k . r
+p p p . . . . B
+. . P . . . . .
+. . . . . N b .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: g4f5
+. n . . . . . .
+. . K . . k . r
+p p p . . . . B
+. . P . . b . .
+. . . . . N . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: f4g6
+. n . . . . . .
+. . K . . k . r
+p p p . . . N B
+. . P . . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+Black move: a6a5
+. n . . . . . .
+. . K . . k . r
+. p p . . . N B
+p . P . . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: c7b8
+. K . . . . . .
+. . . . . k . r
+. p p . . . N B
+p . P . . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: h7h8
+. K . . . . . r
+. . . . . k . .
+. p p . . . N B
+p . P . . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: b8c7
+. . . . . . . r
+. . K . . k . .
+. p p . . . N B
+p . P . . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: h8c8
+. . r . . . . .
+. . K . . k . .
+. p p . . . N B
+p . P . . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: c7d6
+. . r . . . . .
+. . . . . k . .
+. p p K . . N B
+p . P . . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: c8h8
+. . . . . . . r
+. . . . . k . .
+. p p K . . N B
+p . P . . b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: d6e5
+. . . . . . . r
+. . . . . k . .
+. p p . . . N B
+p . P . K b . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: f5d7
+. . . . . . . r
+. . . b . k . .
+. p p . . . N B
+p . P . K . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+White move: g6h8
+. . . . . . . N
+. . . b . k . .
+. p p . . . . B
+p . P . K . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: f7e8
+. . . . k . . N
+. . . b . . . .
+. p p . . . . B
+p . P . K . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: e5f4
+. . . . k . . N
+. . . b . . . .
+. p p . . . . B
+p . P . . . . .
+. . . . . K . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: e8d8
+. . . k . . . N
+. . . b . . . .
+. p p . . . . B
+p . P . . . . .
+. . . . . K . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: h8g6
+. . . k . . . .
+. . . b . . . .
+. p p . . . N B
+p . P . . . . .
+. . . . . K . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: d8c7
+. . . . . . . .
+. . k b . . . .
+. p p . . . N B
+p . P . . . . .
+. . . . . K . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: f4e5
+. . . . . . . .
+. . k b . . . .
+. p p . . . N B
+p . P . K . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: d7e8
+. . . . b . . .
+. . k . . . . .
+. p p . . . N B
+p . P . K . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+White move: e5e6
+. . . . b . . .
+. . k . . . . .
+. p p . K . N B
+p . P . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: e8d7
+. . . . . . . .
+. . k b . . . .
+. p p . K . N B
+p . P . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: e6f7
+. . . . . . . .
+. . k b . K . .
+. p p . . . N B
+p . P . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: d7e8
+. . . . b . . .
+. . k . . K . .
+. p p . . . N B
+p . P . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: f7e8
+. . . . K . . .
+. . k . . . . .
+. p p . . . N B
+p . P . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: b6c5
+. . . . K . . .
+. . k . . . . .
+. . p . . . N B
+p . p . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+White move: e8f7
+. . . . . . . .
+. . k . . K . .
+. . p . . . N B
+p . p . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Black move: c7d8
+. . . k . . . .
+. . . . . K . .
+. . p . . . N B
+p . p . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+R . . . . . . .
+Picking a random legal move.
+White move: a1g1
+. . . k . . . .
+. . . . . K . .
+. . p . . . N B
+p . p . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+. . . . . . R .
+Black move: d8c8
+. . k . . . . .
+. . . . . K . .
+. . p . . . N B
+p . p . . . . .
+. . . . . . . .
+P P . . . . . .
+. . . P . . . .
+. . . . . . R .
+Picking a random legal move.
+White move: g6h4
+. . k . . . . .
+. . . . . K . .
+. . p . . . . B
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . . . R .
+Black move: c8d8
+. . . k . . . .
+. . . . . K . .
+. . p . . . . B
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . . . R .
+White move: f7g8
+. . . k . . K .
+. . . . . . . .
+. . p . . . . B
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . . . R .
+Black move: d8e7
+. . . . . . K .
+. . . . k . . .
+. . p . . . . B
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . . . R .
+White move: g1e1
+. . . . . . K .
+. . . . k . . .
+. . p . . . . B
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+Black move: e7d6
+. . . . . . K .
+. . . . . . . .
+. . p k . . . B
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+White move: g8f8
+. . . . . K . .
+. . . . . . . .
+. . p k . . . B
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+Black move: d6c7
+. . . . . K . .
+. . k . . . . .
+. . p . . . . B
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+White move: h6g7
+. . . . . K . .
+. . k . . . B .
+. . p . . . . .
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+Black move: c7d8
+. . . k . K . .
+. . . . . . B .
+. . p . . . . .
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+White move: g7e5
+. . . k . K . .
+. . . . . . . .
+. . p . . . . .
+p . p . B . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+Black move: d8c8
+. . k . . K . .
+. . . . . . . .
+. . p . . . . .
+p . p . B . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+Picking a random legal move.
+White move: e5b8
+. B k . . K . .
+. . . . . . . .
+. . p . . . . .
+p . p . . . . .
+. . . . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+Black move: c5c4
+. B k . . K . .
+. . . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . p . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+White move: f8e8
+. B k . K . . .
+. . . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . p . . . . N
+P P . . . . . .
+. . . P . . . .
+. . . . R . . .
+Black move: c4b3
+. B k . K . . .
+. . . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . . .
+. . . . R . . .
+Picking a random legal move.
+White move: e1e2
+. B k . K . . .
+. . . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P R . . .
+. . . . . . . .
+Black move: c8b7
+. B . . K . . .
+. k . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P R . . .
+. . . . . . . .
+Picking a random legal move.
+White move: e2g2
+. B . . K . . .
+. k . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+Black move: b7a6
+. B . . K . . .
+. . . . . . . .
+k . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+White move: e8f7
+. B . . . . . .
+. . . . . K . .
+k . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+Black move: a6b7
+. B . . . . . .
+. k . . . K . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+White move: f7g8
+. B . . . . K .
+. k . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+Black move: b7c8
+. B k . . . K .
+. . . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+White move: g8f8
+. B k . . K . .
+. . . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+Black move: c8d8
+. B . k . K . .
+. . . . . . . .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+White move: f8g7
+. B . k . . . .
+. . . . . . K .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+Black move: d8e7
+. B . . . . . .
+. . . . k . K .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+White move: b8c7
+. . . . . . . .
+. . B . k . K .
+. . p . . . . .
+p . . . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+Black move: c6c5
+. . . . . . . .
+. . B . k . K .
+. . . . . . . .
+p . p . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+White move: c7d6
+. . . . . . . .
+. . . . k . K .
+. . . B . . . .
+p . p . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+Black move: e7d8
+. . . k . . . .
+. . . . . . K .
+. . . B . . . .
+p . p . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+White move: g7h8
+. . . k . . . K
+. . . . . . . .
+. . . B . . . .
+p . p . . . . .
+. . . . . . . N
+P p . . . . . .
+. . . P . . R .
+. . . . . . . .
+Picking a random legal move.
+Black move: b3b2
+. . . k . . . K
+. . . . . . . .
+. . . B . . . .
+p . p . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+White move: d6c5
+. . . k . . . K
+. . . . . . . .
+. . . . . . . .
+p . B . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Black move: d8c7
+. . . . . . . K
+. . k . . . . .
+. . . . . . . .
+p . B . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Picking a random legal move.
+White move: c5b6
+. . . . . . . K
+. . k . . . . .
+. B . . . . . .
+p . . . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Black move: c7b8
+. k . . . . . K
+. . . . . . . .
+. B . . . . . .
+p . . . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+White move: h8g8
+. k . . . . K .
+. . . . . . . .
+. B . . . . . .
+p . . . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Black move: b8c8
+. . k . . . K .
+. . . . . . . .
+. B . . . . . .
+p . . . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Picking a random legal move.
+White move: b6c7
+. . k . . . K .
+. . B . . . . .
+. . . . . . . .
+p . . . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Black move: c8c7
+. . . . . . K .
+. . k . . . . .
+. . . . . . . .
+p . . . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+White move: g8h7
+. . . . . . . .
+. . k . . . . K
+. . . . . . . .
+p . . . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Black move: c7d8
+. . . k . . . .
+. . . . . . . K
+. . . . . . . .
+p . . . . . . .
+. . . . . . . N
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+White move: h4g6
+. . . k . . . .
+. . . . . . . K
+. . . . . . N .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Black move: d8c7
+. . . . . . . .
+. . k . . . . K
+. . . . . . N .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. p . P . . R .
+. . . . . . . .
+Picking a random legal move.
+White move: d2d4
+. . . . . . . .
+. . k . . . . K
+. . . . . . N .
+p . . . . . . .
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: c7d8
+. . . k . . . .
+. . . . . . . K
+. . . . . . N .
+p . . . . . . .
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: g6f4
+. . . k . . . .
+. . . . . . . K
+. . . . . . . .
+p . . . . . . .
+. . . P . N . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: d8c8
+. . k . . . . .
+. . . . . . . K
+. . . . . . . .
+p . . . . . . .
+. . . P . N . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: f4h5
+. . k . . . . .
+. . . . . . . K
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: c8d7
+. . . . . . . .
+. . . k . . . K
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: h7g8
+. . . . . . K .
+. . . k . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: d7e8
+. . . . k . K .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: g8h7
+. . . . k . . .
+. . . . . . . K
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: e8d8
+. . . k . . . .
+. . . . . . . K
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: h7g8
+. . . k . . K .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: d8c7
+. . . . . . K .
+. . k . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: g8f8
+. . . . . K . .
+. . k . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: c7b8
+. k . . . K . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: f8e8
+. k . . K . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: b8c7
+. . . . K . . .
+. . k . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: g2f2
+. . . . K . . .
+. . k . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . R . .
+. . . . . . . .
+Black move: c7b8
+. k . . K . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . R . .
+. . . . . . . .
+White move: e8f7
+. k . . . . . .
+. . . . . K . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . R . .
+. . . . . . . .
+Black move: b8c8
+. . k . . . . .
+. . . . . K . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . R . .
+. . . . . . . .
+White move: f2h2
+. . k . . . . .
+. . . . . K . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+Black move: c8d7
+. . . . . . . .
+. . . k . K . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: h2g2
+. . . . . . . .
+. . . k . K . .
+. . . . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: d7c6
+. . . . . . . .
+. . . . . K . .
+. . k . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: f7e8
+. . . . K . . .
+. . . . . . . .
+. . k . . . . .
+p . . . . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Black move: c6d5
+. . . . K . . .
+. . . . . . . .
+. . . . . . . .
+p . . k . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: e8d8
+. . . K . . . .
+. . . . . . . .
+. . . . . . . .
+p . . k . . . N
+. . . P . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+Picking a random legal move.
+Black move: d5d4
+. . . K . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . k . . . .
+P . . . . . . .
+. p . . . . R .
+. . . . . . . .
+White move: g2h2
+. . . K . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . k . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+Picking a random legal move.
+Black move: d4c3
+. . . K . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . k . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: d8c8
+. . K . . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . k . . . . .
+. p . . . . . R
+. . . . . . . .
+Black move: c3d4
+. . K . . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . k . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: c8d7
+. . . . . . . .
+. . . K . . . .
+. . . . . . . .
+p . . . . . . N
+. . . k . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+Black move: d4e5
+. . . . . . . .
+. . . K . . . .
+. . . . . . . .
+p . . . k . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: d7c8
+. . K . . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . k . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+Black move: e5e6
+. . K . . . . .
+. . . . . . . .
+. . . . k . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: c8d8
+. . . K . . . .
+. . . . . . . .
+. . . . k . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+Black move: e6f7
+. . . K . . . .
+. . . . . k . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: d8c7
+. . . . . . . .
+. . K . . k . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+Black move: f7g8
+. . . . . . k .
+. . K . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: c7d8
+. . . K . . k .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+Black move: g8h7
+. . . K . . . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: d8e7
+. . . . . . . .
+. . . . K . . k
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+Picking a random legal move.
+Black move: h7g8
+. . . . . . k .
+. . . . K . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. p . . . . . R
+. . . . . . . .
+White move: h2h4
+. . . . . . k .
+. . . . K . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . R
+P . . . . . . .
+. p . . . . . .
+. . . . . . . .
+Black move: g8h7
+. . . . . . . .
+. . . . K . . k
+. . . . . . . .
+p . . . . . . N
+. . . . . . . R
+P . . . . . . .
+. p . . . . . .
+. . . . . . . .
+White move: e7f8
+. . . . . K . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . . . . . R
+P . . . . . . .
+. p . . . . . .
+. . . . . . . .
+Picking a random legal move.
+Black move: b2b1n
+. . . . . K . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . . . . . R
+P . . . . . . .
+. . . . . . . .
+. n . . . . . .
+White move: h4e4
+. . . . . K . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . . R . . .
+P . . . . . . .
+. . . . . . . .
+. n . . . . . .
+Black move: b1c3
+. . . . . K . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . . R . . .
+P . n . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+White move: e4d4
+. . . . . K . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . R . . . .
+P . n . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: c3e4
+. . . . . K . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . R n . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+White move: f8e8
+. . . . K . . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . R n . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+Black move: e4g3
+. . . . K . . .
+. . . . . . . k
+. . . . . . . .
+p . . . . . . N
+. . . R . . . .
+P . . . . . n .
+. . . . . . . .
+. . . . . . . .
+White move: e8f7
+. . . . . . . .
+. . . . . K . k
+. . . . . . . .
+p . . . . . . N
+. . . R . . . .
+P . . . . . n .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+Black move: g3f5
+. . . . . . . .
+. . . . . K . k
+. . . . . . . .
+p . . . . n . N
+. . . R . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: f7e8
+. . . . K . . .
+. . . . . . . k
+. . . . . . . .
+p . . . . n . N
+. . . R . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: f5h6
+. . . . K . . .
+. . . . . . . k
+. . . . . . . n
+p . . . . . . N
+. . . R . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+White move: d4d5
+. . . . K . . .
+. . . . . . . k
+. . . . . . . n
+p . . R . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: h7g8
+. . . . K . k .
+. . . . . . . .
+. . . . . . . n
+p . . R . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: e8d7
+. . . . . . k .
+. . . K . . . .
+. . . . . . . n
+p . . R . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: g8f8
+. . . . . k . .
+. . . K . . . .
+. . . . . . . n
+p . . R . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: d5d6
+. . . . . k . .
+. . . K . . . .
+. . . R . . . n
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: f8f7
+. . . . . . . .
+. . . K . k . .
+. . . R . . . n
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: d6h6
+. . . . . . . .
+. . . K . k . .
+. . . . . . . R
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+Black move: f7g8
+. . . . . . k .
+. . . K . . . .
+. . . . . . . R
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: d7c8
+. . K . . . k .
+. . . . . . . .
+. . . . . . . R
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: g8f8
+. . K . . k . .
+. . . . . . . .
+. . . . . . . R
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: c8b8
+. K . . . k . .
+. . . . . . . .
+. . . . . . . R
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: f8e8
+. K . . k . . .
+. . . . . . . .
+. . . . . . . R
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: b8a8
+K . . . k . . .
+. . . . . . . .
+. . . . . . . R
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: e8d8
+K . . k . . . .
+. . . . . . . .
+. . . . . . . R
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: h6e6
+K . . k . . . .
+. . . . . . . .
+. . . . R . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: d8c7
+K . . . . . . .
+. . k . . . . .
+. . . . R . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: e6d6
+K . . . . . . .
+. . k . . . . .
+. . . R . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: c7d6
+K . . . . . . .
+. . . . . . . .
+. . . k . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+White move: a8a7
+. . . . . . . .
+K . . . . . . .
+. . . k . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: d6e7
+. . . . . . . .
+K . . . k . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: a7b8
+. K . . . . . .
+. . . . k . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: e7d8
+. K . k . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: b8a8
+K . . k . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: d8e7
+K . . . . . . .
+. . . . k . . .
+. . . . . . . .
+p . . . . . . N
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+White move: h5f6
+K . . . . . . .
+. . . . k . . .
+. . . . . N . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: e7f8
+K . . . . k . .
+. . . . . . . .
+. . . . . N . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: a8b7
+. . . . . k . .
+. K . . . . . .
+. . . . . N . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: f8g7
+. . . . . . . .
+. K . . . . k .
+. . . . . N . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: b7c8
+. . K . . . . .
+. . . . . . k .
+. . . . . N . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: g7f8
+. . K . . k . .
+. . . . . . . .
+. . . . . N . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: f6g8
+. . K . . k N .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: f8e8
+. . K . k . N .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: g8h6
+. . K . k . . .
+. . . . . . . .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: e8e7
+. . K . . . . .
+. . . . k . . .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: h6g8
+. . K . . . N .
+. . . . k . . .
+. . . . . . . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: e7e8
+. . K . k . N .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: g8h6
+. . K . k . . .
+. . . . . . . .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: e8f8
+. . K . . k . .
+. . . . . . . .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: c8d7
+. . . . . k . .
+. . . K . . . .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: f8g7
+. . . . . . . .
+. . . K . . k .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: d7e8
+. . . . K . . .
+. . . . . . k .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: g7h8
+. . . . K . . k
+. . . . . . . .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: e8f7
+. . . . . . . k
+. . . . . K . .
+. . . . . . . N
+p . . . . . . .
+. . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+Black move: a5a4
+. . . . . . . k
+. . . . . K . .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: f7e8
+. . . . K . . k
+. . . . . . . .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: h8g7
+. . . . K . . .
+. . . . . . k .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: e8d7
+. . . . . . . .
+. . . K . . k .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: g7f8
+. . . . . k . .
+. . . K . . . .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: d7d8
+. . . K . k . .
+. . . . . . . .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+Black move: f8g7
+. . . K . . . .
+. . . . . . k .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: d8e7
+. . . . . . . .
+. . . . K . k .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: g7h8
+. . . . . . . k
+. . . . K . . .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: e7f8
+. . . . . K . k
+. . . . . . . .
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Picking a random legal move.
+Black move: h8h7
+. . . . . K . .
+. . . . . . . k
+. . . . . . . N
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: h6g8
+. . . . . K N .
+. . . . . . . k
+. . . . . . . .
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+Black move: h7h8
+. . . . . K N k
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+p . . . . . . .
+P . . . . . . .
+. . . . . . . .
+. . . . . . . .
+White move: g8f6
+Game over. Result: 1/2-1/2
