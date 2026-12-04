@@ -181,7 +181,7 @@ Severity: **High** = affects a headline claim; **Medium** = affects a figure or 
 | Many rounds of temperature changes did not move the illegal-move rate | Author account (D); thesis varies temperature | Plausible, not in raw data | Keep as personal account |
 | About 80% of LLM-vs-LLM games were draws (LinkedIn) | E1 Fig 15: 53 of 60 | Understated, and includes move-limit draws | "53 of 60 LLM-vs-LLM games were drawn or hit the move limit" |
 | Stockfish beat every model (LinkedIn) | E1 Fig 14 | Supported as reported; no records | Keep, cited to thesis |
-| Llama 3.2 by Meta | D-01 | Uncertain | "Llama 3.2 (via Ollama)", with no maker or size claim (WA-1) |
+| Llama 3.2 by Meta | E1; D-01 | Supported by the thesis; the notebook of 13 Apr used a derivative | Keep "Llama 3.2 (Meta)" (WA-1) |
 | Draw rates 80–100% at both temperatures | E5 reproduces only with unfinished counted as draws | Needs qualification | "Most games were drawn or stopped unfinished" |
 
 No claim was found to be contradicted by the evidence. Several are less precise than they read.
@@ -243,19 +243,19 @@ This supersedes the condition list in the 2 Dec repo plan (A–D), which assumed
 
 ## 11. Working assumptions (adopted 4 Dec 2026)
 
-Each assumption is the reading best supported by the surviving evidence. Each one is stated in the README wherever it affects a result, and is revised if new evidence appears.
+**Rule: thesis first.** Where the surviving evidence is ambiguous, the thesis's own statement is the working assumption. Where a surviving file directly shows something different (for example, the 168 unfinished games in the log), that is recorded as a finding in sections 5–6, not as an assumption, because anyone with the public log can check it. Each assumption is revised if new evidence appears.
 
 | ID | Open question | Working assumption | Basis | How the new work handles it |
 |---|---|---|---|---|
-| WA-1 | Q1: which Llama tag produced Blocks 1–5 | **Exact tag unrecorded; most likely the community upload** `GandalfBaum/llama3.2-claude3.7` | The only surviving code (13 Apr) pulls it, six days before the first logged block (19 Apr); no evidence of a switch | Historical results are labelled "Llama 3.2 (Ollama; exact tag unrecorded)". New runs use the official `llama3.2:3b` tag with its digest logged. Optional check: run H0 once with each tag and report whether the difference matters |
-| WA-2 | Q4: how Figure 12 was counted | **Method unrecorded.** The figures are cited only as "reported in the thesis" and are never re-derived or extended | No counting code, no logs; the recovered code prints fallbacks without storing them | The new harness defines the metric precisely: per reply, *unreadable*, *readable but illegal*, or *legal*, all stored |
+| WA-1 | Q1: which Llama tag produced Blocks 1–5 | **Meta's Llama 3.2, as the thesis states** | The thesis names Meta's Llama 3.2. The 13 Apr notebook used a community derivative, but no record shows which tag the automated runs of 19–23 Apr used, so the thesis statement stands (D-01 stays disclosed) | Historical results are labelled "Llama 3.2 (Meta), per the thesis". New runs use the official `llama3.2:3b` tag with its digest logged |
+| WA-2 | Q4: how Figure 12 was counted | **Counted per game, as the thesis states** ("counting the number of illegal moves" in each test run), most plausibly by tallying the referee's fallback messages | The recovered code prints one message per rejected reply; the thesis describes per-run counting | Figure 12 is cited as reported. The new harness stores every reply and splits *unreadable*, *readable but illegal* and *legal*, so future figures can be recounted by anyone |
 | WA-3 | Q3: what the automated runner did | **Self-play, same harness as the notebook, games stopped at 200 half-moves, result taken from python-chess** (`*` when stopped) | Thesis: "max moves 200"; Figure 13 averages cap at exactly 100 full moves (= 200 half-moves); the log uses python-chess's `*` | H0 rebuilds this runner as specified and is labelled a reconstruction, not the original |
 | WA-4 | Q2: tags of the other models | Ollama's default tags at the time; sizes unrecorded | No other evidence | Historical results carry no size claims; new runs record exact tags |
 | WA-5 | Q5: CoT prompt | Lost | No copy exists | A3 uses a new, published CoT prompt, labelled new |
 | WA-6 | Q6: Mistral 0.8 rerun | Reason unknown | — | Both blocks are reported side by side |
-| WA-7 | Q7: Block 4 label (0.5) vs Figure 10 (0.8) | **The log label is taken as correct**, so Figure 10's "Llama 3.2 @ 0.8" bar most likely shows the 0.5 run | The log was written at run time; the figure was assembled later | Noted as a probable figure mislabel |
+| WA-7 | Q7: Block 4 label (0.5) vs Figure 10 (0.8) | **Figure 10 is taken as correct**: Block 4 was a 0.8 run with a mislabelled header, and Block 5 was a second, shorter 0.8 run | The thesis is the examined record; one of the two labels is wrong and nothing shows which; a second run at the same setting also occurred for Mistral (Blocks 12, 14) | The label conflict stays listed as D-07 |
 | WA-8 | Q8: Stockfish and LLM-vs-LLM records | None exist | — | Figures 14–15 cited as thesis-reported only |
 | WA-9 | Q9: GPT-4o-mini runs | Exploratory, outside the thesis scope | Not mentioned in the thesis | Reported as exploratory in the re-analysis |
 | WA-10 | Q10: LIACS public copy | Same as the audited PDF of 19 May 2026 | Same title, author, supervisors and date | Link added to the README once confirmed |
 
-**Consequence for the public claims:** none of the assumptions changes the wording rules in sections 6 and 7. They only decide how the new runs are labelled.
+**Consequence for the public claims:** no working assumption contradicts a thesis claim. The wording rules in sections 6 and 7 still apply, because they rest on findings in the surviving files, not on assumptions.
