@@ -42,7 +42,7 @@ The original results log (`recovered/CHESS_MOVES.txt`, 340 games) shows that **1
 ```
 python analysis/parse_results.py       # recovered log -> data/original_results_tidy.csv
 python analysis/summarise_results.py   # per-block summary + Figure 10 reconciliation -> results/
-python -m unittest discover -s tests   # 5 tests
+python -m unittest discover -s tests   # all tests (referee tests need python-chess)
 ```
 
 Requires Python 3.10 or later; the re-analysis uses the standard library only.
@@ -51,15 +51,51 @@ Requires Python 3.10 or later; the re-analysis uses the standard library only.
 
 Every condition plays Stockfish at a low level and changes one thing against the thesis-like set-up: no legal-move list; history only, no board; chain-of-thought; and a referee that returns its reason for one retry. Each model reply is stored and classed as unreadable, readable but illegal, or legal. The full design is in section 9 of the dossier; results will appear here as each condition completes.
 
+| Condition | Board (FEN) | Legal-move list | Move history | Reasoning | On an illegal reply |
+|---|---|---|---|---|---|
+| **H0** thesis-like | Yes | Yes | No | Short answer (10 tokens) | Random legal move |
+| **A1** no list | Yes | No | No | Short answer | Random legal move |
+| **A2** history only | No | No | Yes | Short answer | Random legal move |
+| **A3** chain-of-thought | Yes | No | No | Step by step (512 tokens), final `MOVE:` line | Random legal move |
+| **A4** retry | Yes | No | No | As A3 | Referee's reason, one retry, then random |
+| **H0-self** | as H0, in self-play | | | | Reconstruction check of the thesis runner |
+
+A unit test checks that each condition differs from its neighbour in exactly the parts listed here.
+
+### How the harness measures
+
+- **Three classes per reply.** *Unreadable* (no UCI move found), *readable but illegal*, *legal*. Errors from the model server are a fourth, separate class and never count as illegal moves.
+- **Two readings per reply.** The thesis harness accepted a reply only if it was exactly a move; that strict reading is logged next to the lenient one the harness acts on, so both counts come from the same data.
+- **Unfinished is not a draw.** Games stopped at the 200 half-move cap are recorded as `*` / unfinished.
+- **Honest prompts.** Each prompt states what really happens after an illegal reply.
+- **Everything is logged.** Every prompt, reply, timing and move source (model, retry, random swap, engine) goes to `runs/<run>/events.jsonl`; the model digest, Stockfish settings, prompt version, seed and git commit go to `manifest.json`. Random swaps are seeded per game.
+
+## Running the experiments
+
+Needs Python 3.10+, [Ollama](https://ollama.com) and a Stockfish binary.
+
+```
+pip install -e .                       # installs python-chess and the `fluent` command
+ollama pull llama3.2:3b
+fluent check --stockfish $(which stockfish)              # python-chess, Ollama, model digest, Stockfish
+fluent pilot --condition A3 --stockfish $(which stockfish)   # times one game, projects run lengths
+fluent run   --condition H0 --games 30 --stockfish $(which stockfish)
+fluent summarise                        # one row per run -> results/new_runs_summary.csv
+```
+
+Runs resume where they stopped: rerun the same command and finished games are skipped (a game cut off mid-way is discarded and replayed). Without installing, use `PYTHONPATH=src python -m fluent ...`.
+
 ## Repository layout
 
 ```
 recovered/   original thesis artefacts, unchanged (see recovered/MANIFEST.md)
-analysis/    parsing and reconciliation code
+analysis/    parsing and reconciliation code for the original log
 data/        tidy table of the 340 original games
-results/     per-block summary and Figure 10 reconciliation
+results/     per-block summary, Figure 10 reconciliation, and new-run summaries
+src/fluent/  the new harness: conditions, prompts, parsing, referee, players, runner, summary, CLI
+runs/        new run logs (events.jsonl + manifest.json per run)
 docs/        reconstruction dossier
-tests/       unit tests for the parser
+tests/       unit tests (python -m unittest discover -s tests)
 ```
 
 ## Licence
