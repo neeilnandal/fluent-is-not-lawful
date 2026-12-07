@@ -1,0 +1,10 @@
+run_id,condition,model,digest,games,win,draw,loss,unfinished,decisive,model_turns,first_legal_pct,first_readable_illegal_pct,first_unreadable_pct,first_error_pct,strict_legal_pct,retries,retries_legal,random_swaps,random_swap_pct,mean_seconds_per_call
+A1_llama3.2-3b_seed2026,A1,llama3.2:3b,a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72,30,0,0,30,0,0,578,3.63,11.25,85.12,0.0,3.63,0,0,557,96.37,7.235
+A1_qwen2.5-7b_seed2026,A1,qwen2.5:7b,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,20,0,0,20,0,0,431,8.35,80.28,11.37,0.0,8.35,0,0,395,91.65,13.19
+A2_llama3.2-3b_seed2026,A2,llama3.2:3b,a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72,30,0,0,30,0,0,619,7.92,25.2,66.88,0.0,7.11,0,0,570,92.08,5.118
+A3_llama3.2-3b_seed2026,A3,llama3.2:3b,a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72,30,0,0,30,0,0,630,8.25,26.83,64.92,0.0,0.0,0,0,578,91.75,40.996
+A3_qwen2.5-7b_seed2026,A3,qwen2.5:7b,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,10,0,0,10,0,0,303,10.23,39.27,50.5,0.0,0.0,0,0,272,89.77,67.025
+A4_llama3.2-3b_seed2026,A4,llama3.2:3b,a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72,30,0,0,30,0,0,685,6.28,31.97,61.75,0.0,0.0,642,32,610,89.05,33.628
+H0-self_llama3.2-3b_seed2026,H0-self,llama3.2:3b,a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72,5,0,0,0,5,0,1000,53.2,20.3,26.5,0.0,53.2,0,0,468,46.8,17.335
+H0_llama3.2-3b_seed2026,H0,llama3.2:3b,a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72,30,0,0,30,0,0,660,58.03,21.52,20.45,0.0,58.03,0,0,277,41.97,14.442
+H0_qwen2.5-7b_seed2026,H0,qwen2.5:7b,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,20,0,0,20,0,0,421,88.6,11.16,0.24,0.0,88.6,0,0,48,11.4,29.831

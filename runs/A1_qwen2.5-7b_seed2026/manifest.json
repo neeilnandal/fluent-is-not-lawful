@@ -1,0 +1,54 @@
+{
+  "run_id": "A1_qwen2.5-7b_seed2026",
+  "harness_version": "0.1.0",
+  "git_commit": "5792ead9395370895851d195547dba87f4769e38+dirty",
+  "started_at": "2026-12-06T17:18:32+00:00",
+  "condition": {
+    "id": "A1",
+    "label": "No legal-move list: board only",
+    "show_fen": true,
+    "show_legal_moves": false,
+    "show_history": false,
+    "cot": false,
+    "on_illegal": "random_swap",
+    "opponent": "stockfish",
+    "options": {
+      "temperature": 0.9,
+      "top_p": 0.9,
+      "num_predict": 10
+    },
+    "max_plies": 200
+  },
+  "prompts": {
+    "version": "2026-12-04.1",
+    "system_short": "You are playing a game of chess. Reply with exactly one move in UCI format (for example e2e4, or e7e8q for a promotion). Do not write anything else.",
+    "system_cot": "You are playing a game of chess. Think step by step about the position, then finish with one final line of the form MOVE: <move in UCI format> (for example MOVE: e2e4, or MOVE: e7e8q for a promotion)."
+  },
+  "llm": {
+    "model": "qwen2.5:7b",
+    "host": "http://localhost:11434",
+    "ollama_version": "0.17.1",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "opponent": {
+    "engine": "Stockfish 19",
+    "path": "C:\\stockfish\\stockfish\\stockfish-windows-x86-64-universal.exe",
+    "skill_level": 0,
+    "movetime_s": 0.05
+  },
+  "seed": 2026,
+  "games_requested": 20,
+  "python": "3.12.7",
+  "python_chess": "1.11.2",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

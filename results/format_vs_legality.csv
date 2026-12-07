@@ -1,0 +1,10 @@
+run_id,condition,model,first_attempts,harness_legal_pct,legal_any_format_pct,wrong_format_but_legal_pct,uci_legal_pct,uci_illegal_pct,san_legal_pct,san_illegal_pct,hybrid_legal_pct,hybrid_illegal_pct,no_move_pct,retries_after_format_feedback,rescued_after_format_feedback_pct,retries_after_illegal_feedback,rescued_after_illegal_feedback_pct
+A1_llama3.2-3b_seed2026,A1,llama3.2:3b,578,3.63,27.16,23.53,3.63,11.25,22.84,60.03,0.69,1.38,0.17,,,,
+A1_qwen2.5-7b_seed2026,A1,qwen2.5:7b,431,8.35,8.35,0.0,8.35,80.28,0.0,11.37,0.0,0.0,0.0,,,,
+A2_llama3.2-3b_seed2026,A2,llama3.2:3b,619,7.92,29.56,21.65,7.92,25.2,20.84,31.18,0.81,4.2,9.85,,,,
+A3_llama3.2-3b_seed2026,A3,llama3.2:3b,630,8.25,19.84,11.59,8.25,26.83,8.25,35.87,3.33,8.25,9.21,,,,
+A3_qwen2.5-7b_seed2026,A3,qwen2.5:7b,303,10.23,18.48,8.25,10.23,39.27,8.25,32.34,0.0,5.61,4.29,,,,
+A4_llama3.2-3b_seed2026,A4,llama3.2:3b,685,6.28,17.37,11.09,6.28,31.97,8.61,33.58,2.48,7.15,9.93,423,5.44,219,4.11
+H0-self_llama3.2-3b_seed2026,H0-self,llama3.2:3b,1000,53.2,54.5,1.3,53.2,20.3,1.3,25.2,0.0,0.0,0.0,,,,
+H0_llama3.2-3b_seed2026,H0,llama3.2:3b,660,58.03,60.45,2.42,58.03,21.52,2.42,17.88,0.0,0.0,0.15,,,,
+H0_qwen2.5-7b_seed2026,H0,qwen2.5:7b,421,88.6,88.6,0.0,88.6,11.16,0.0,0.24,0.0,0.0,0.0,,,,

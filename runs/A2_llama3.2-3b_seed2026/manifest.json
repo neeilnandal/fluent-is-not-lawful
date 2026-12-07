@@ -1,0 +1,54 @@
+{
+  "run_id": "A2_llama3.2-3b_seed2026",
+  "harness_version": "0.1.0",
+  "git_commit": "5792ead9395370895851d195547dba87f4769e38+dirty",
+  "started_at": "2026-12-05T15:34:04+00:00",
+  "condition": {
+    "id": "A2",
+    "label": "History only: no board, no list",
+    "show_fen": false,
+    "show_legal_moves": false,
+    "show_history": true,
+    "cot": false,
+    "on_illegal": "random_swap",
+    "opponent": "stockfish",
+    "options": {
+      "temperature": 0.9,
+      "top_p": 0.9,
+      "num_predict": 10
+    },
+    "max_plies": 200
+  },
+  "prompts": {
+    "version": "2026-12-04.1",
+    "system_short": "You are playing a game of chess. Reply with exactly one move in UCI format (for example e2e4, or e7e8q for a promotion). Do not write anything else.",
+    "system_cot": "You are playing a game of chess. Think step by step about the position, then finish with one final line of the form MOVE: <move in UCI format> (for example MOVE: e2e4, or MOVE: e7e8q for a promotion)."
+  },
+  "llm": {
+    "model": "llama3.2:3b",
+    "host": "http://localhost:11434",
+    "ollama_version": "0.17.1",
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "opponent": {
+    "engine": "Stockfish 19",
+    "path": "C:\\stockfish\\stockfish\\stockfish-windows-x86-64-universal.exe",
+    "skill_level": 0,
+    "movetime_s": 0.05
+  },
+  "seed": 2026,
+  "games_requested": 30,
+  "python": "3.12.7",
+  "python_chess": "1.11.2",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

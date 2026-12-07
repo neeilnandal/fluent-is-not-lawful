@@ -21,7 +21,7 @@ This repository has three layers, kept strictly apart:
 |---|---|---|
 | **Historical** (Feb–May 2026) | The surviving thesis artefacts, unchanged, with checksums: `recovered/` | Complete |
 | **Re-analysis** (Dec 2026) | Code that parses the original results log and reproduces the thesis's win/draw figures: `analysis/`, `data/`, `results/` | Complete |
-| **New research** (Dec 2026) | A rebuilt, tested harness and new runs, labelled as new | In progress |
+| **New research** (Dec 2026) | A rebuilt, tested harness and new runs, labelled as new: `src/`, `runs/` | v1 complete (7 Dec 2026) |
 
 Thesis results always come from the original runs and are cited to the thesis. Results produced by code in this repository are reported separately and are never presented as thesis results.
 
@@ -47,9 +47,45 @@ python -m unittest discover -s tests   # all tests (referee tests need python-ch
 
 Requires Python 3.10 or later; the re-analysis uses the standard library only.
 
+## What the new runs found (v1, 5–7 December 2026)
+
+These are new results from this repository's harness, not thesis results. Two open models ran locally through Ollama: **Llama 3.2 3B** (`llama3.2:3b`, digest `a80c4f17acd5…`) and **Qwen 2.5 7B** (`qwen2.5:7b`, digest `845dbda0ea48…`), against **Stockfish 19 at Skill Level 0**. In total: 205 games (200 against Stockfish, 5 in self-play) and about 5,300 logged model turns, plus 642 retries, with every prompt and reply in `runs/`.
+
+**Headline: the rules lived in the scaffolding.** Given the board and the list of legal moves, both models looked largely lawful. Without the list, most of that legality disappeared, even for the model whose answers stayed perfectly well-formed.
+
+| Model | Condition | Games | Legal on first try (harness, UCI only) | Legal in any notation | Readable move but illegal |
+|---|---|---|---|---|---|
+| Llama 3.2 3B | **H0** board + legal-move list | 30 | 58.0% | 60.5% | 21.5% |
+| Llama 3.2 3B | **A1** board only | 30 | 3.6% | 27.2% | 11.3% |
+| Llama 3.2 3B | **A2** move history only | 30 | 7.9% | 29.6% | 25.2% |
+| Llama 3.2 3B | **A3** board + chain-of-thought | 30 | 8.3% | 19.8% | 26.8% |
+| Llama 3.2 3B | **A4** as A3 + one retry with the referee's reason | 30 | 6.3% | 17.4% | 32.0% |
+| Qwen 2.5 7B | **H0** board + legal-move list | 20 | 88.6% | 88.6% | 11.2% |
+| Qwen 2.5 7B | **A1** board only | 20 | 8.4% | 8.4% | 80.3% |
+| Qwen 2.5 7B | **A3** board + chain-of-thought | 10 | 10.2% | 18.5% | 39.3% |
+
+*"Legal in any notation"* re-reads replies written in standard algebraic notation (`e4`, `Nf3`) or a hybrid (`Nb1c3`) against the logged position (`analysis/format_vs_legality.py`). The harness itself accepts only the requested UCI format; both readings come from the same logs.
+
+What the runs show:
+
+1. **Take the list away and legality collapses.** Llama 3.2 3B fell from 60% to 27% legal in any notation; Qwen 2.5 7B fell from 89% to 8%.
+2. **Fluent is not lawful.** Without the list, 89% of Qwen's replies were still well-formed UCI moves, but only 8% were legal. The larger model kept its format and lost the rules. For the 3B model, part of the apparent drop was format: about a quarter of its board-only replies were legal moves in the wrong notation.
+3. **Chain-of-thought did not restore legality.** For Llama 3.2 3B, legality in any notation was lower with reasoning (20%) than without (27%); for Qwen 2.5 7B it rose from 8% to 18%, still far below the 89% the list gave. Reasoning also loosened the answer format: in A3, half or more of replies broke format (65% for Llama, 51% for Qwen).
+4. **Telling the model why it was wrong rarely helped.** In A4, only 5.4% of retries after format feedback, and 4.1% after illegal-move feedback, produced a legal move (642 retries).
+5. **The board helped little beyond the move history.** For Llama 3.2 3B, board only (27%) and history only (30%) were about the same.
+6. **Unfinished games come from self-play, not from the models.** All 200 games against Stockfish ended in checkmate. All 5 thesis-style self-play games (H0-self, Llama 3.2 3B) reached the 200 half-move cap unfinished, matching the pattern in the original thesis log, where 49% of games were unfinished. In self-play, legality (53%) was close to H0 against Stockfish (58%).
+
+**Limits.** Two small open models, one seed, temperature 0.9, 10–30 games per condition, CPU inference. Qwen 2.5 7B ran H0, A1 and A3 only, and its A3 has 10 games. Because illegal replies are replaced by random legal moves, positions differ between conditions. These results describe these runs; they are not general claims about LLMs. Every model won zero games, which is expected against Stockfish.
+
+**Relation to the thesis.** The thesis reported 11–16% illegal moves falling to 2–4% after prompt changes including chain-of-thought (Figure 12, as reported; the raw counts did not survive). That set-up always supplied the legal-move list, which these runs show carried most of the rule-following. The thesis's Llama 3.2 runs did not record a model tag, so its figures and these are not directly comparable.
+
+Run tables: `results/new_runs_summary.csv` (`fluent summarise`) and `results/format_vs_legality.csv`.
+
+**Next (v1.1, planned 20 Dec 2026):** Qwen 2.5 7B on A2 and A4; unfinished self-play games scored by Stockfish; more seeds.
+
 ## The experiments
 
-Every condition plays Stockfish at a low level and changes one thing against the thesis-like set-up: no legal-move list; history only, no board; chain-of-thought; and a referee that returns its reason for one retry. Each model reply is stored and classed as unreadable, readable but illegal, or legal. The full design is in section 9 of the dossier; results will appear here as each condition completes.
+Every condition plays Stockfish at a low level and changes one thing against the thesis-like set-up: no legal-move list; history only, no board; chain-of-thought; and a referee that returns its reason for one retry. Each model reply is stored and classed as unreadable, readable but illegal, or legal. The full design is in section 9 of the dossier.
 
 | Condition | Board (FEN) | Legal-move list | Move history | Reasoning | On an illegal reply |
 |---|---|---|---|---|---|
@@ -82,6 +118,14 @@ fluent pilot --condition A3 --stockfish $(which stockfish)   # times one game, p
 fluent run   --condition H0 --games 30 --stockfish $(which stockfish)
 fluent summarise                        # one row per run -> results/new_runs_summary.csv
 ```
+
+Then separate wrong format from illegal moves (re-reads every logged reply against its logged position; the harness's own figures are unchanged):
+
+```
+python analysis/format_vs_legality.py   # -> results/format_vs_legality.csv
+```
+
+The strict-reading column (`strict_legal_pct`) applies only to short-answer conditions (H0, A1, A2): a chain-of-thought reply always contains reasoning text, so it can never be "only a move".
 
 Runs resume where they stopped: rerun the same command and finished games are skipped (a game cut off mid-way is discarded and replayed). Without installing, use `PYTHONPATH=src python -m fluent ...`.
 
