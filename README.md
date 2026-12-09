@@ -145,3 +145,7 @@ tests/       unit tests (python -m unittest discover -s tests)
 ## Licence
 
 Code: MIT. The thesis itself is published by Leiden University; it is cited here, not redistributed.
+
+## Methodology, Reproducibility & Tooling Disclosure
+
+I formulated the research questions, designed the evaluation methodology, executed all runs locally, and reviewed every change prior to commit. Every metric reported in this README is deterministically computed from logged transcripts in `runs/` via the scripts in `analysis/` and verified by the test suite. No scores, labels, or numbers were generated or estimated by a language model. Claude (Anthropic) was used as a development assistant to draft harness scaffolding, unit tests, and documentation, and to assist in auditing the recovered thesis files for consistency. The original thesis (Leiden University, 2026) and its recovered files remain unaltered.
